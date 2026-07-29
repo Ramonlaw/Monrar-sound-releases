@@ -20,6 +20,12 @@ desativar o Secure Boot na BIOS antes.
 
 Dúvidas ou problemas: abra uma [issue](../../issues).
 
+## Créditos
+
+- [@Ramonlaw](https://github.com/Ramonlaw) — criação e desenvolvimento
+- [Helder Lage Procopio Junior](https://github.com/lpjhelder) (@lpjhelder)
+- [Claude](https://github.com/claude) (@claude)
+
 ---
 
 © 2026 Monrar. Todos os direitos reservados.
